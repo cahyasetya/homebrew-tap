@@ -1,27 +1,27 @@
 class Labctl < Formula
   desc "Terminal app for running local dev infrastructure on Docker"
   homepage "https://github.com/cahyasetya/labctl"
-  version "0.1.3"
+  version "0.1.4"
 
   on_macos do
     on_arm do
-      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.3/labctl_v0.1.3_darwin_arm64.tar.gz"
-      sha256 "a8d7948e08f1c11bac344799eb680d01da0f432a19bc85573d9f06ac3e885be7"
+      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.4/labctl_v0.1.4_darwin_arm64.tar.gz"
+      sha256 "04b1610020e05f019b3fd9964cbbb627392d77c8a809160985282ebc5055f8e8"
     end
     on_intel do
-      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.3/labctl_v0.1.3_darwin_amd64.tar.gz"
-      sha256 "9140888eed8f5e7cb99ee4940ce7738cdb96ef31e98dcdf7746f8352a79f7116"
+      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.4/labctl_v0.1.4_darwin_amd64.tar.gz"
+      sha256 "7614fcff74913e335ef30b1e08f63bb531cf47ea5185a4bad31c083e88b988fa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.3/labctl_v0.1.3_linux_arm64.tar.gz"
-      sha256 "b7b7b21b8aa84ce023e85855eaee59da86ee68dc132af81ee30d7ff65698a84d"
+      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.4/labctl_v0.1.4_linux_arm64.tar.gz"
+      sha256 "6a2f8c5dc656286d56a71515109856a623cfdeb67a0639721b3f75625365ffb1"
     end
     on_intel do
-      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.3/labctl_v0.1.3_linux_amd64.tar.gz"
-      sha256 "1f16242c93b97063c538d8789a8c538ee8970e0e35fa63edb638374a4200bb1c"
+      url "https://github.com/cahyasetya/labctl/releases/download/v0.1.4/labctl_v0.1.4_linux_amd64.tar.gz"
+      sha256 "737152d1e47b939c0ea171b872d4984d7175aed77d76dbf2afb6343e444ac566"
     end
   end
 
